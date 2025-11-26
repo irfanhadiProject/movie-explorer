@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Inter:wght@400;700&display=swap');
+@import 'tailwindcss';
+
+:root {
+  --font-title: 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Background & Surface */
+  --color-bg: #0f1115;
+  --color-surface: #1a1c20;
+  --color-hover: #2a2d33;
+
+  /* Text */
+  --color-text: #f1f1f1;
+  --color-text-muted: #9ca3af;
+
+  /* Accent & Highlights */
+  --color-accent: #c41e3a;
+  --color-accent-soft: #e0475b;
+
+  /* Border & Shadow */
+  --color-border: #2e3035;
+  --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.3);
+
+  /* Optional gradient for banners or buttons */
+  --gradient-accent: linear-gradient(135deg, #c41e3a, #e0475b);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+li {
+  list-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0px 1000px var(--color-surface) inset !important;
+  -webkit-text-fill-color: var(--color-text) !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
